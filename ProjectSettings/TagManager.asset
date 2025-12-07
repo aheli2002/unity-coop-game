@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Player1
+  - Player2
+  - Spikes
+  - Pushable
+  - PizzaBox
+  - Key
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Door
+  - PizzaBox
+  - Player1
+  - Player2
+  - BlockPlayer2
+  - 
+  - Laser
+  - Background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 1635141997
+    locked: 0
+  - name: Player
+    uniqueID: 1491790933
+    locked: 0
+  - name: Door
+    uniqueID: 2171386427
+    locked: 0
+  - name: Background
+    uniqueID: 3036929303
+    locked: 0
+  m_RenderingLayers:
+  - Default
